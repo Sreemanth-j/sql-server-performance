@@ -2,30 +2,15 @@
 
 A practical collection of SQL Server and .NET data-access examples focused on query performance, indexing, and maintainable persistence code.
 
-## Goals
-- Explain how query plans and indexes affect performance.
-- Demonstrate efficient filtering, joins, pagination, and data access.
-- Compare practical Entity Framework Core and SQL approaches.
-- Use repeatable sample data and measurement methods.
+## Implemented starter
+- Customer and sales-order sample schema with a small synthetic seed dataset.
+- Sargable date-range query example.
+- Covering-index candidate for customer order history, with a reminder to validate using actual plans and representative data.
 
-## Planned stack
-SQL Server, T-SQL, C#, Entity Framework Core, and BenchmarkDotNet where appropriate.
+## Run
+Execute `sql/01-schema-and-seed.sql`, then `sql/02-query-tuning-examples.sql` in a disposable SQL Server database. Review scripts before execution.
 
-## Planned topics
-- Index design and trade-offs
-- Execution-plan analysis
-- Sargable predicates
-- Pagination strategies
-- Stored procedures versus parameterized queries
-- EF Core tracking, projections, and query tuning
-- Transactions and concurrency
+## Next steps
+Add larger reproducible data generation, actual execution-plan walkthroughs, pagination comparisons, EF Core tracking/projection examples, transaction/concurrency scenarios, and benchmark methodology.
 
-## Roadmap
-- [ ] Reproducible sample schema and seed data
-- [ ] Baseline queries and execution-plan notes
-- [ ] Indexing examples
-- [ ] .NET data-access samples
-- [ ] Benchmark methodology and results
-- [ ] Tests and documentation
-
-Performance claims will include the test environment and measurement method. All examples will use original sample data.
+All sample data is synthetic. Performance claims must include environment and measurement details.
